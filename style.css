@@ -48,3 +48,198 @@ body {
   font-family: "Dancing Script", cursive;  font-weight: 700; /* you can change 400-700 */ 
 }
 
+
+/* ===== Professional Portfolio Color Theme ===== */
+
+:root {
+  --primary: #142B4A;
+  --accent: #0F766E;
+  --background: #F8FAFC;
+  --background-alt: #EEF4F7;
+  --card: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #DCE5EC;
+}
+
+/* Main page */
+body {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--primary) !important;
+  color: #FFFFFF !important;
+}
+
+.navbar a {
+  color: #FFFFFF;
+  transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+  color: #5EEAD4;
+}
+
+/* About / Hero section */
+#about {
+  background-color: var(--primary);
+}
+
+#about > .absolute.inset-0.bg-cover {
+  filter: blur(3px) brightness(45%);
+}
+
+#about > .absolute.inset-0:not(.bg-cover) {
+  background-color: rgba(20, 43, 74, 0.68) !important;
+}
+
+#about h1,
+#about p {
+  color: #FFFFFF;
+}
+
+/* Section backgrounds */
+#education,
+#experience,
+#projects,
+#certificates,
+#design,
+#book-section,
+#travel {
+  background: var(--background) !important;
+  color: var(--text);
+}
+
+/* Alternate section backgrounds */
+#experience,
+#certificates,
+#travel {
+  background: var(--background-alt) !important;
+}
+
+/* Section headings */
+section h2 {
+  color: var(--primary);
+}
+
+/* Cards */
+.card {
+  background-color: var(--card) !important;
+  color: var(--text);
+  border-color: var(--border);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(20, 43, 74, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 28px rgba(20, 43, 74, 0.12);
+}
+
+/* Education and experience card accent */
+#education .card,
+#experience .card {
+  border-left: 4px solid var(--accent) !important;
+}
+
+/* Card headings and paragraphs */
+.card h3 {
+  color: var(--primary);
+}
+
+.card p {
+  color: var(--text);
+}
+
+.card .text-gray-500,
+.card .text-gray-600 {
+  color: var(--muted) !important;
+}
+
+/* Primary buttons */
+.btn-primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #FFFFFF !important;
+}
+
+.btn-primary:hover {
+  background-color: #115E59 !important;
+  border-color: #115E59 !important;
+}
+
+/* Outline buttons */
+.btn-outline {
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline:hover {
+  background-color: var(--primary) !important;
+  color: #FFFFFF !important;
+}
+
+/* Book review buttons */
+#book-section .btn {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #FFFFFF !important;
+}
+
+/* Links */
+#design a,
+#book-section a {
+  color: var(--accent);
+}
+
+#design a:hover,
+#book-section a:hover {
+  color: var(--primary);
+}
+
+/* Images and videos */
+section img,
+section video {
+  max-width: 100%;
+}
+
+#design img,
+#travel img {
+  border-radius: 12px;
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary) !important;
+  color: #FFFFFF !important;
+}
+
+footer a,
+footer .footer-title {
+  color: #FFFFFF !important;
+}
+
+footer a:hover {
+  color: #5EEAD4 !important;
+}
+
+/* Smooth navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  #about h1 {
+    font-size: 2.2rem;
+  }
+
+  #about .dancing-script {
+    font-size: 2.6rem;
+  }
+}
+
