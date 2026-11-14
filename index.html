@@ -1,935 +1,150 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shojjoti | Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shojjoti Hossen | Web Developer &amp; CSE Student</title>
 
-  <!-- DaisyUI + Tailwind -->
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
+<meta name="description" content="Portfolio of Shojjoti Hossen, a CSE student and web developer in Dhaka. Projects, design, book reviews and travel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark';if(localStorage.getItem('side')==='min')document.documentElement.classList.add('min')}catch(e){document.documentElement.dataset.theme='dark'}
+</script>
 
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-
-  <!-- External CSS -->
-  <link rel="stylesheet" href="style.css">
-
-  <!-- Font Awesome for social icons -->
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
 
-<body class="inter-font bg-base-100 text-gray-800">
 
-  <!-- Navbar -->
-  <nav class="navbar bg-[#142B4A] text-white px-5">
-    <div class="navbar-start">
-      <div class="dropdown">
-        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
-          </svg>
-        </div>
-        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box mt-3 w-52 p-2 shadow text-black">
-          <li><a href="#about">About</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#certificates">Certificates</a></li>
-          <li><a href="#design">Design</a></li>          
-          <li><a href="#travel">Travel</a></li>
-        </ul>
-      </div>
-      <a class="btn btn-ghost text-2xl montserrat-font">Shojjoti</a>
-    </div>
-    <div class="navbar-end hidden lg:flex">
-      <ul class="menu menu-horizontal px-1">
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#design">Design</a></li>        
-        <li><a href="#travel">Travel</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- About -->
-  <section id="about" 
-      class="py-24 relative overflow-hidden"> 
-      <div 
-        class="absolute inset-0 bg-cover bg-center"
-        style="background-image: url('images/bg.jpg'); filter: blur(6px) brightness(50%);">
-      </div>
-  
-  <div class="absolute inset-0   bg-[#334155]"></div>
- 
-  <div class="relative container mx-auto px-5">
-    
-    <h1 class="text-5xl font-extrabold montserrat-font text-center mb-12 text-white "> Hi, I'm <span class="dancing-script text-6xl">Shojjoti !</span> </h1>
-
-    
-    <div class="flex flex-col lg:flex-row items-center justify-center gap-12">
-
-      
-      <img 
-        src="images/sareePNG.png"
-        class="w-64 rounded-3xl shadow-2xl 
-               border border-white/30 
-               backdrop-blur-xl
-               hover:scale-105 transition duration-300"   alt="Shojjoti"
-      />
-
-      
-      <div class="lg:w-1/2 text-white max-w-2xl text-lg leading-relaxed">
-
-        <p>
-          I'm a dedicated Computer Science & Engineering student with a strong passion for  web development, UI/UX design, creative content, and digital storytelling.
-        </p>
-
-        <p class="mt-4">
-          I enjoy building clean, user-friendly digital experiences and exploring creativity through 
-          writing, photography, and visual art.
-        </p>
-
-        <p class="mt-4">
-          As a traveler and mountain trekking lover, I find inspiration in nature, challenges, and new experiences.
-        </p>
-
-        <p class="mt-6">
-          📞 <span class="font-semibold">Phone:</span> +880 1842624266
-        </p>
-
-        <a href="mailto:shojjotihhossenbd30@gmail.com" class="btn btn-primary mt-5">
-          Hire Me
-        </a>
-      </div>
-
-    </div>
-  </div>
-  </section>
-
-  <!-- Education -->
-  <section id="education"  class="py-20 bg-[#F8FAFC] fade-section">
-  <div class="container mx-auto px-5">
-    <h2 class="text-4xl font-extrabold montserrat-font mb-12 text-center">
-      Education
-    </h2>
-
-    <div class="grid md:grid-cols-2 gap-8">
-
-      <!-- Card -->
-      <div class="group card bg-white shadow-xl p-6 border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3 mb-3">
-          <span class="text-orange-600 text-2xl">🎓</span>
-          <h3 class="font-bold text-xl">B.Sc. in Computer Science & Engineering</h3>
-        </div>
-        <p class="font-medium">American International University Bangladesh (2023 - Present)</p>
-        <p class="text-sm mt-3 text-gray-600">Relevant Coursework: Software, Web Development, Data Structures, AI, Database Systems.</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-6 border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3 mb-3">
-          <span class="text-blue-600 text-2xl">📘</span>
-          <h3 class="font-bold text-xl">Higher Secondary Certificate (HSC)</h3>
-        </div>
-        <p class="font-medium">National College of Education, Narsingdi (2020 - 2022)</p>
-        <p class="text-sm mt-3 text-gray-600">Major: Science | GPA: 5.00</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-6 border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3 mb-3">
-          <span class="text-orange-600 text-2xl">📗</span>
-          <h3 class="font-bold text-xl">Secondary School Certificate (SSC)</h3>
-        </div>
-        <p class="font-medium">MORJAL K.M.B. HIGH SCHOOL (2018 - 2020)</p>
-        <p class="text-sm mt-3 text-gray-600">Major: Science | GPA: 4.89</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-6 border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3 mb-3">
-          <span class="text-orange-600 text-2xl">🏅</span>
-          <h3 class="font-bold text-xl">Junior School Certificate (JSC)</h3>
-        </div>
-        <p class="font-medium">MORJAL K.M.B. HIGH SCHOOL (2015 - 2018)</p>
-        <p class="text-sm mt-3 text-gray-600">Major: Science | GPA: 5.00</p>
-        <p class="text-sm mt-2 text-gray-600">Awarded General Grade Scholarship</p>
-      </div>
-
-    </div>
-
-  </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience"  class="py-20 bg-[#EEF4F7] fade-section">
-  <div class="container mx-auto px-5">
-    <h2 class="text-4xl font-extrabold montserrat-font mb-12 text-center">
-      Work Experience
-    </h2>
-
-    <div class="space-y-8">
-      
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl">🖼️</span>
-          <h3 class="text-xl font-semibold">INFO-GRAPHIC DESIGNER | 10 MINUTE SCHOOL</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2021 - 2021</p>
-        <p class="mt-3 text-gray-700">Designed high-quality lecture slides for live classes. Strong PowerPoint and presentation design skills.</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl">📈</span>
-          <h3 class="text-xl font-semibold">AFFILIATE MANAGER | 10 MINUTE SCHOOL</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2021 - 2022</p>
-        <p class="mt-3 text-gray-700">Hands-on experience in affiliate marketing strategies.</p>
-        <p class="text-gray-700 mt-2">Met monthly targets and strengthened communication & management skills.</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl">🛒</span>
-          <h3 class="text-xl font-semibold">SALES EXECUTIVE | TASTY TREAT</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2022 - 2023</p>
-        <p class="mt-3 text-gray-700">Promoted products, achieved sales targets, and delivered excellent customer service.</p>
-      </div>
-
-    </div>
-  </div>
-  </section>
-
-
-  <!-- Projects -->
-  <section id="projects" class="py-16 bg-base-200 fade-section">
-  <div class="container mx-auto px-5">
-    <h2 class="text-3xl font-bold montserrat-font mb-12 text-center">Projects</h2>
-
-    <div class="grid md:grid-cols-3 gap-10">
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <video class="w-full rounded-t-lg" controls>
-          <source src="images/Projects/DLC Project.mp4" type="video/mp4" />
-        </video>
-        <div class="card-body">
-          <h3 class="card-title">Automatic Fire & Smoke Detecting System</h3>
-          <p>
-            Real-time fire and smoke detection system using Arduino,
-            flame sensor, buzzer, and LCD display for safety alerts.
-          </p>
-        </div>
-      </div>
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <video class="w-full rounded-t-lg" controls>
-          <source src="images/Projects/trafficControl .mp4" type="video/mp4" />
-        </video>
-        <div class="card-body">
-          <h3 class="card-title">Automated Car Parking System</h3>
-          <p>
-            Smart parking system using sensors + microcontroller
-            to automate vehicle entry, exit & space detection.
-          </p>
-        </div>
-      </div>
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <video class="w-full rounded-t-lg" controls>
-          <source src="images/Projects/WeddingM.mp4" type="video/mp4" />
-        </video>
-        <div class="card-body">
-          <h3 class="card-title">Wedding Management System</h3>
-          <p>You can simply plan your wedding by our agency. <br>
-          lets plan your wedding program togther!
-          <br> <br>
-          This site done my "Java" 
-        </p>
-        </div>
-      </div>      
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/treeHouse.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Tea House Website</h3>
-          <p>
-            Fully responsive portfolio built using HTML, Tailwind CSS,
-            DaisyUI .
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/tea-shop-ad-page" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://github.com/Shojjoti/tea-shop-ad-page" target="_blank"
-               class="btn btn-sm btn-primary ">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/panguin.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Penguin Fashion</h3>
-          <p>
-            Penguin fashion winter collection E-commarce website
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/Penguin-fashion-web" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://shojjoti.github.io/Penguin-fashion-web/" target="_blank"
-               class="btn btn-sm btn-primary">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/Assignment1.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Online Protfolio Demo</h3>
-          <p>
-            Its a demo of e-portfolio which is done by HTML ans CSS 
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/First-assignment" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://shojjoti.github.io/First-assignment/" target="_blank"
-               class="btn btn-sm btn-primary">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/BarnHouse.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Rinterio</h3>
-          <p>
-            The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal accents, and large windows that flood the space with natural light.
-            <br> <br>
-            website build by only HTML and CSS
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/Barn_house_assignment03" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://shojjoti.github.io/Barn_house_assignment03/" target="_blank"
-               class="btn btn-sm btn-primary">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/bike.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Biker Zone</h3>
-          <p>
-            Biker Zone is a bike selling shop website, where you can see the avaliable model of bikes and buy them.  
-            <br> <br>
-            website build by only HTML and CSS
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/Biker_Zone_Web" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://shojjoti.github.io/Biker_Zone_Web/" target="_blank"
-               class="btn btn-sm btn-primary">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-white shadow-lg hover:shadow-2xl transition">
-        <figure>
-          <img src="images/Projects/fitness.png" class="w-full h-48 object-cover rounded-t-lg" />
-        </figure>
-        <div class="card-body">
-          <h3 class="card-title">Fitness Gym</h3>
-          <p>
-            Get body in shape & stay healthy <br>
-            A huge selection of health and fitness content, healthy recipes and transformation stories to help you get fit and stay fit!
-            <br> <br>
-            website build by only HTML and CSS
-          </p>
-
-          <div class="mt-4 flex justify-between">
-            <a href="https://github.com/Shojjoti/second-assignment" target="_blank"
-               class="btn btn-sm btn-outline">
-              GitHub
-            </a>
-            <a href="https://shojjoti.github.io/second-assignment/" target="_blank"
-               class="btn btn-sm btn-primary">
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-  </section>
-
-  <!-- Extra Activities -->
-   <section id="experience" class="py-20 bg-gradient-to-br from-yellow-50 to-orange-100 fade-section">
-  <div class="container mx-auto px-5">
-    <h2 class="text-4xl font-extrabold montserrat-font mb-12 text-center">
-      EXTRA-CURRICULAR ACTIVITIES
-
-    </h2>
-
-    <div class="space-y-8">
-      
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl"></span>
-          <h3 class="text-xl font-semibold">AIUB COMPUTER CLUB | GENERAL MEMBER</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2023-Present </p>
-        <p class="mt-3 text-gray-700">Participated in workshops and seminars on emerging technologies and software tools. <br>
-        Assisted in organizing club events, competitions and other activities. <br>
-        Developed teamwork and communication skills through arranging various events.
-      </p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl"></span>
-          <h3 class="text-xl font-semibold">NATIONAL NEWSPAPER OLYMPIAD | DISTRICT COORDINATOR</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2020- 2024 </p>
-        <p class="mt-3 text-gray-700">Coordinated and managed the Olympiad at the district level,nsuring smooth execution of events.</p>
-        <p class="text-gray-700 mt-2">Liaised with participants, schools, and organizing teams to acilitate communication and logistics</p>
-        <p class="text-gray-700 mt-2">Monitored registrations, schedules, and overall progress to achieve successful event outcomes</p>
-        <p class="text-gray-700 mt-2">Developed leadership, organizational, and problem-solving skills through active coordination.</p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl"></span>
-          <h3 class="text-xl font-semibold">WRITERS’ CLUB BD | VOICE ARTIST & DESIGN EXCUTIVE</h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2020-2022 </p>
-        <p class="mt-3 text-gray-700">Recorded and roduced audio content for club projects, enhancing presentation and communication skills. <br>
-        Designed visual materials, including graphics and layouts, to support clubpublications and campaigns. <br>
-
-        Strengthened technical skills in audio editing, graphic design, and multimedia tools.
-        </p>
-      </div>
-
-      <div class="group card bg-white shadow-xl p-7 rounded-xl border-l-4 border-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
-        <div class="flex items-center gap-3">
-          <span class="text-orange-600 text-2xl"></span>
-          <h3 class="text-xl font-semibold">COX BAZAR MALL | INTERNSHIP </h3>
-        </div>
-        <p class="text-sm text-gray-500 mt-1">2020-2021 </p>
-        <p class="mt-3 text-gray-700">Trained how to assist customers with inquiries and purchases,ensuring a positive shopping experience. <br> <br>
-        Learned about invoicing and digital sales knowledge. 
-        </p>
-      </div>
-
-    </div>
-  </div>
-  </section>
-
-
-  <!-- Certificates -->
-  <section id="certificates" class="py-16 bg-yellow-100 fade-section">
-    <div class="container mx-auto px-5">
-      <h2 class="text-3xl font-bold montserrat-font mb-8 text-center"> Certificates & Achievements</h2>
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
-        <img src="images/EnviromentClub.jpg" class="rounded-lg shadow-lg" />
-        <img src="images/leaderShip.jpg" class="rounded-lg shadow-lg" />
-        <img src="images/leadershipSummit.jpg" class="rounded-lg shadow-lg" />
+<body data-page="home">
+    <button class="menu" id="menu" aria-label="Open menu">&#9776; Menu</button>
+    <div class="app">
+        <aside class="side" id="side" aria-label="Main navigation"></aside>
         
-      </div>
-    </div>
-  </section>
+        <main class="main">
+            <!-- Home -->
+            <section id="home" class="sec hero">
+                <div>
+                    <p class="kicker">Software engineering student · Dhaka</p>
+                    <h1>Hi, I'm<br>Shojjoti <span class="grad">Hossen</span></h1>
+                    <p class="role">Web Developer &amp; Aspiring Software Engineer</p>
+                    <p class="lead">I build responsive, user-friendly web apps and embedded systems, with clean code and clear interfaces. Final-year CSE student at AIUB, open to internships and full-time roles.</p>
+                    <div class="cta"><a class="btn pri" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a></div>
+                    <ul class="chips">
+                        <li>Explorer</li>
+                        <li>Quick learner</li>
+                        <li>Web developer</li>
+                        <li>Organizer</li>
+                        <li>Adventurelalist</li>
+                    </ul>
+                </div>
+                <div class="photo">
+                    <img src="images/ShojjotiProtfolioPhoto.webp" alt="Portrait of Shojjoti Hossen">
+                </div>
+            </section>
+            <!-- About -->
+            <section id="about" class="sec">
+                <p class="kicker">About</p>
+                <h2>A builder who loves to explore.</h2>
+                <p class="lead">I'm a CSE student passionate about web development, UI/UX design and digital storytelling. Outside code I trek mountains, shoot photos, draw and review books.</p>
+                <ul class="chips" id="stack"></ul>
+                <div class="grid3">
+                    <div class="panel stat"><b>3.52</b><span>Current CGPA</span></div>
+                    <div class="panel stat"><b>9</b><span>Projects built</span></div>
+                    <div class="panel stat"><b>2023</b><span>B.Sc. CSE at AIUB</span></div>
+                </div>
+            </section>
+            <!-- Education -->
+            <section id="education" class="sec">
+                <p class="kicker">Education</p>
+                <h2>Where I studied</h2>
+                <div class="panel edu-main">
+                    <div><h3>B.Sc. in Computer Science &amp; Engineering</h3><p class="sub">American International University-Bangladesh · Software, Web Development, Data Structures, AI, Databases</p></div>
+                    <div class="edu-meta"><span class="tag">2023 – Present</span><span class="sub">CGPA 3.52</span></div>
+                </div>
+                <div class="grid3">
+                    <div class="panel edu"><span class="tag">2020 – 2022</span>
+                        <h3>HSC · Science</h3>
+                        <p class="sub">National College of Education, Narsingdi</p>
+                        <span class="chip">GPA 5.00</span>
+                    </div>
+                    <div class="panel edu"><span class="tag">2018 – 2020</span>
+                        <h3>SSC · Science</h3>
+                        <p class="sub">Morjal K.M.B. High School</p>
+                        <span class="chip">GPA 4.89</span>
+                    </div>
+                    <div class="panel edu"><span class="tag">2015 – 2018</span>
+                        <h3>JSC · Science</h3>
+                        <p class="sub">Morjal K.M.B. High School</p>
+                        <span class="chip">GPA 5.00 · Scholarship</span>
+                    </div>
+                </div>
+            </section>
+            <!-- Experience -->
+            <section id="experience" class="sec">                
+                <p class="kicker">Experience</p>
+                <h2>Work &amp; leadership</h2>
+                <div class="tabs" id="expTabs" role="tablist"></div>
+                <div class="panel timeline" id="expList"></div>
+            </section>
 
-  <!-- Design -->
-  <section id="design" class="py-16 bg-base-200 fade-section">
-    <div class="container mx-auto px-5">
-      <h2 class="text-3xl font-bold montserrat-font mb-8 text-center">Graphic Design & Illustration</h2>
-      <h4>For more design check my instragram handle ---
-        <a class="blue" href="https://www.instagram.com/readwith_shojjoti/?hl=en">Shojjoti hossen</a></h4>
-        <br><br>
-      <div class="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
-
-      <img src="images/Illustration/avro.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/body.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/body2.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/body3.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/body4.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/eye.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/eye2.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/Face1.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/face2.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/face3.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/face4.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/girl.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/humayuh.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/kodom.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/lip.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/people.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/people2.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/people3.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/sunset.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-      <img src="images/Illustration/typo.jpg" class="w-full rounded-xl shadow-lg hover:scale-[1.03] hover:shadow-xl transition-all duration-300" />
-
-    </div>
-
-
-    </div>
-    
-  </section>
-
-  <!-- Book Review -->
-  <section id="book-section" class="py-16 bg-yellow-50 fade-section">
-  <div class="container mx-auto px-5">
-    <h2 class="text-3xl font-bold montserrat-font mb-12 text-center">
-      Bookish Photography & Reviews
-    </h2>
-  
-    <div class="space-y-16">
-
-      <!-- Review 1 -->
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img src="images/book1.jpg" class="rounded-lg shadow-lg" />
-        <div>
-          <h3 class="text-2xl font-bold mb-3">জলের দেশে স্থলপদ্ম </h3>
-          <p class="text-lg">     
+            <!-- Projects -->
+            <section id="projects" class="sec">
+                <p class="kicker">Projects</p>
+                <h2>Selected work</h2>
+                <div class="grid2" id="projects-grid"></div>
+            </section>
             
-            বইটির প্রথম গল্প ' পিঁপড়া ' ।  পিঁপড়া গল্পে দেখা যায় নিজের লাশ নর্দমায় ভেসে থাকা অবস্থা  ব্যক্তি দেখতে পাচ্ছে। নর্দমায় ভেসে থাকা তার লাশের সাথে  পিঁপড়ার কথোপকথন। লাশ তথা তাকে খাওয়া নিয়ে পিঁপড়ের রাজনীতি। এ গল্পটিতে লেখক নাম পুরুষের ব্যবহার করেন। 
+            <!-- Certificates -->
+            <section id="certificates" class="sec">
+                <p class="kicker">Certificates</p>
+                <h2>Certificates &amp; achievements</h2>
+                <div class="grid3" id="certs"></div>
+            </section>
+
+            <!-- Design -->
+            <section id="design" class="sec">
+                <p class="kicker">Design</p>
+                <h2>Graphic design &amp; illustration</h2>
+                <div class="strip" id="illustrations"></div>
+                <a class="link" href="https://www.instagram.com/readwith_shojjoti/" target="_blank" rel="noopener">More design on Instagram →</a>
+            </section>
+            <!-- Books -->
+            <section id="books" class="sec">
+                <p class="kicker">Books</p>
+                <h2>Book reviews &amp; photography</h2>
+                <div class="grid2" id="reviews"></div>
+                <h3 class="subhead">Book photography</h3>
+                <div class="strip" id="bookshots"></div>
+            </section>
             
-            দ্বিতীয় গল্পটি  হচ্ছে ' মেয়েটি সাগ্রহে প্রশ্ন করলো '। প্লট টিতে দুর্ভিক্ষের সময়কার একটি চিত্র তুলে ধরা হয়। দূর্ভিক্ষে একদিকে যেমন উচ্চবিত্ত পরিবারের মানুষেরা বাড়ি বসে মাংস রান্না করে আনন্দ করে খায়, পরিবারে নতুন সদস্য আশার আনন্দে মেতে ওঠে। অন্যদিকে তেমনি হাজার হাজার পরিবার এই দূর্ভিক্ষে না খেতে পেয়ে মারা যাচ্ছে। কেউ আবার গল্পের নামের মতো প্রশ্ন করে বসে! বেঁচে থাকার আসল লড়াই অস্তিত্ববাদকে টিকিয়ে রাখার জন্যই ' মেয়েটাও সাগ্রহে প্রশ্ন করে '। 
+            <!-- Contact -->
+            <section id="contact" class="sec">
+                <p class="kicker">Contact me</p>
+                <h2>Let's work together.</h2>
+                <p class="lead">Hiring, or have a project in mind? Send a message and it opens in your email app, addressed to me.</p>
+                <form class="panel form" id="mail">
+                    <label>Your name<input name="name" autocomplete="name" required placeholder="Your name"></label>
+                    <label>Your email<input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label>
+                    <label>Message<textarea name="msg" rows="4" required placeholder="Tell me about the role or project"></textarea></label>
+                    <button class="btn pri" type="submit">Send message</button>
+                </form>
+                <ul class="chips social">
+                    <li><a href="https://www.linkedin.com/in/shojjoti-hossen/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://github.com/Shojjoti" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.facebook.com/shojjoti.hossen/" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://www.youtube.com/@shojjotihossen5192" target="_blank" rel="noopener">YouTube</a></li>
+                </ul>
+            </section>
             
-            ' হৃৎপিণ্ডের ঘ্রাণ ' নিতান্ত সাধারণ মানুষ শামসুল আলমকে নিয়ে লেখা। যে হঠাৎ করে কিছুক্ষণের জন্য অন্ধ হয়ে যায়৷ গল্পটিতে সমাজের ক্ষমতাশীল মানুষের ক্ষমতার ব্যবহার আর শামসুল আলমের অন্ধ  ভিক্টিম হয়ে থাকার কথা বলা হয়। তারপর লেখকের গল্পের মোড় নেয় ক্ষমতাবানেরা তার ক্ষমতার ব্যবহার করে যায় তখন সে দৃশ্য না দেখার জন্য শামসুল আলম চিরতরে অন্ধ হয়ে যেতে চায়। কিন্তু পারেনা। লেখক হয়ত শামসুল আলমের এই দৃশ্য দেখে চিরঅন্ধত্ব চাওয়ার সাথেই হৃৎপিণ্ডের ঘ্রাণটা শুনতে পায়!! 
-            
-            পরবর্তী গল্পটি হচ্ছে ' ল্যাম্পপোস্ট '। ল্যাম্পপোস্ট গল্পটিও লেখক নাম পুরুষের ব্যবহারের মাধ্যমে লেখা শুরু করেন। তবে হুট করে লেখক ন্যারেশন চেঞ্জ করে উত্তম পুরুষে চলে যান।  এ গল্পটি পুরোটা সাজিয়েছেন লেখক অন্ধকারে৷ ল্যামপোস্টের আলোয় সংসার করা, রান্না করা, রাতের খাবার খাওয়া ৷  সবচেয়ে মূল থিম ছিল রাতের অন্ধকারে ল্যাপপোস্টের আলোর নিচে ক্ষুদার্ত চার বছরের বাচ্চার মুখে স্তন দেওয়া।
-          </p>
-          <button class="btn btn-sm mt-4 bg-[#d17f0d] text-white">
-            <a href="https://www.instagram.com/p/COot53nH6Te/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Read More</a>
-            
-          </button>
-        </div>
-      </div>
-
-      <!-- Review 2 -->
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img src="images/book2.jpg" class="rounded-lg shadow-lg" />
-        <div>
-          <h3 class="text-2xl font-bold mb-3"> শব্দজাল </h3>
-          <p class="text-lg">
-            শব্দজাল ' বইটি রবিন জামান খানের লেখা৷ রবিন জামান খানের লেখার সা‌থে আমার প্রথম প‌রিচয় এই বই‌য়ের সূ‌ত্রে। এটি একটি সাইকোলজিক্যাল থ্রিলার উপন্যাস। ১৫৮ পেইজের ছোট একটি ঔপন্যা‌সিকা।
-            <br>           
-            ' শব্দজাল ' নামটি শুনলেই বোঝা যায় বইটিতে নিশ্চয়ই কোনো শব্দের জাল বোনা হয়েছে। আসলেই তাই। শব্দের জাল বুনেই প্রফেসর জাকারিয়া অরূপে প্রফেসর জ্যাকের বাক্য বিনিময় ঘ‌টে  ক্রিমিনাল  আব্দুল্লাহ্  আল ফাত্তাহ এর সাথে ।             
-            <br> 
-            ৩১ শে ডিসেম্বর রাত,  সেচ্ছায় অবসর নেওয়া প্রফেসর জ্যাক তখন নিজের কাজে মগ্ন। রাজধানী ঢাকা শহর তখন আনন্দে আপ্লুত। পুরো ঢাকা শহর মেতে ওঠছে নতুন বছরকে বরণ করে নেওয়ার আনন্দে। কিন্তু সেই সময় ঘটে গেছে বিরাট ঘটনা, আইনের সকল সেক্টরের মানুষ কাজ করে যাচ্ছে... 
-            
-            হঠাৎ ফোন এলো প্রফেসর জাকারিয়ার কাছে, তার বন্ধু ফোন দিয়ে জানালো আন্তর্জাতিক পর্যায়ের ক্রিমিনাল আব্দুল্লাহ আল ফাত্তাহ্ এর এয়ারপোর্টে ধরা পরার খব‌রের কথা। সাইকোলজির প্রফেসর জাকারিয়াকে তখন যেতে হলো ফাত্তাহ্ এর সাথে কথা বলার জন্য। ফাত্তাহ্ কোথায় বোমা রেখেছে তা জানবার জন্য। <br>
-            
-            যে কিনা ধরা পরার পর জানায় সে ঢাকাতে দুটি বোমা সেট করেছে যা নতুন বছরের সূর্য উঠার পরই পুরো ঢাকাকে ধ্বংসস্তুপে পরিণত করবে। আবার যে সময় ঢাকা অবস্থান করছে বিশ্বের আরো তিনটি দেশের প্রধান সহ কিছু উচ্চপদস্ত মানুষ।  আর এসব কিছু বাঁচানো, বাংলাদেশের মানুষকে বাঁচানো, বাংলাদেশের মানসম্মান সব এখন প্রফেসরের হাতে। <br>
-            
-            আর প্রফেসরের আছো শুধু শব্দজাল।  তাই তিনি সেই শব্দের জাল বাঁধে ফাত্তার সাথে। জাকারিয়া এবং ফাত্তাহ ইন্টারোগেশন রুমে খুব সুন্দর ভাবে কথা চালিয়ে যান৷ লেখক তাদের কথোপকথন খুব সুন্দর এবং সাবলীল ভাবে চালিয়ে গেছেন।  খুব ধীরে ধীরে উপন্যাসটি চালনা করা হয়েছে, লেখক যে তাড়াহুড়ো করেননি তা বলা বাহুল্য। উপন্যাসটিতে আন্তর্জাতিক বোমারু হিসেবে ফাত্তার চরিত্রটি ছিলো দারুণ খুবই সুন্দর,তার জীবনবৃত্তান্তও ছিলো আকর্ষণীয়। তবে আমার কেন যেনো প্রফেসর জাকারিয়া চরিত্রটি ততটা ভালো লাগেনি।মনে হয়েছে তাকে আরো আকর্ষণীয় করা যেতো, তার চরিত্র যেনো কিছুটা খামতিই রয়ে গেছে ব‌লে আমার মনে হয়েছে।
-            
-            <br> <br>
-            
-            রেটিং : ৩.৯/৫
-          </p>
-          <button class="btn btn-sm mt-4 bg-[#d17f0d] text-white">
-            <a href="https://www.instagram.com/p/COuESZFHZIV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Read More</a>
-            
-          </button>
-        </div>
-      </div>
-
-      <!-- Review 3 -->
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img src="images/book3.jpg" class="rounded-lg shadow-lg" />
-        <div>
-          <h3 class="text-2xl font-bold mb-3">জাদুঘর পাতা আছে এই এখানে</h3>
-          <p class="text-lg">
-            "জাদুঘর পাতা আছে এই এখানে <br>
-            রক্তের ঝিকিমিকি আঁকা যেখানে " <br>
-            "কিশোর পাশা ইমন" এর জাদুঘর পাতা আছে এই এখানে বইটি প্রথমে মূলত দুইটি কাহিনি  নিয়ে শুরু হয়েছে৷ আমরা প্রায়ই শুনতে পাই কোনো নামি-দামি বিশ্ববিদ্যালয়ের ছাত্রের হত্যা, স্বপ্নের ক্যাম্পাসের রুপটাই অন্যরকম হয়ে ওঠে কোনো ছাত্রের কাছে। অন্যায়, অত্যাচার, স্বজনপ্রীতি,  শিক্ষক দুর্নীতি,  প্রশাসনিক উদাসিতা,   রাজনীতি ইত্যাদি নানা বিষয়।
-            
-            বইটিতে দুইটি কাহিনির একঅংশে বলা হয়েছে এমন কিছু গল্প,  বিশ্ববিদ্যায়ের এ অবস্থা দেখে সমাজে আর্বজনা দূর করতে প্রচুর ব্রিলিয়ান্ট দুই ছাত্র মিলে তৈরি করে এক ওয়েবসাইট। যার মাধ্যমে তারা গোপনে কয়েকজনের সাহায্যে করে যাচ্ছে তাদের কাজ।  অনলাইনে তৈরি করছে "জাদুঘর" নামে একটা সংগঠন।  যার মাধ্যমেই অনেক কিছু করে তারা দূর করছে সমাজের এই আর্বজনার মতো মানুষগুলো।  খুনের পর আবার লেখা থাকছে <br>
-            “ জাদুঘর পাতা আছে এই এখানে <br>
-            রক্তের ঝিকিমিকি আঁকা যেখানে ” <br>
-            আবার অন্যদিকে দেখা যাচ্ছে জাদুঘরের এক সদস্য রাকিব পালিয়ে এসেছে পাহাড়ে।  পুলিশ তাকে খোঁজছে৷ কিন্তু রাকিবের স্মৃতিশক্তি হারিয়ে গেছে সে কি করেছে তার মনে নেই।  তারপর এখানে তুলে ধরা হয়েছে বাংলাদেশের সেনাবাহিনীর সাথে পাহাড়ি মানুষের সম্পর্ক। সেনাবাহিনী কি অত্যাচার করে তার গল্প।  (যা নিঃসন্দেহে লেখকের সাহসীকতার কাজ)  ধর্ষন, হাহাকার, লুটপাট,  পাহাড়ের কালো রাজনীতি নানা দৃশ্য আছে এ অংশটিতে। 
-            তারপর লেখক দুটো গল্পকে মিলিয়ে অসাধারণ একটা প্লট তৈরি করেছে৷ শেষে সকল থ্রিলার বইয়ের মতো একটা কঠোর ধাক্কা দিতেও ভুলেননি।  ফিনিশিং টা খুব সুন্দর ছিলো। 
-            
-            এই বইটাতে যেমন আছে বিশ্ববিদ্যালয় জীবনের হাহাকার, রাজনীতি, রেগিং, শিক্ষার্থীদের ওই বয়সে প্রেম,  পরক্রিয়া, সেক্স, ড্রাগ,  সাইকোলজিক্যাল ডিসওর্ডার। তেমনি বাংলাদেশের রাজনৈতিক কিছুদিক, পাহাড়ি রাজনীতি , অন্যায়, অত্যাচার, অনিয়ম, অবিচার,  আর্মিদের পাহাড়িদের প্রতি অত্যাচার, সামাজিক বাস্তবতা সব! সব। 
-            অনেক ভালো লেগেছে বইটি ,মানে কি বলব কি নেই বইটিতে!  ৪৪৬ পেইজের জার্নিটা খুব ভালো কাটবে 😃 
-            রেটিং : ৪.৫/৫
-
-          <button class="btn btn-sm mt-4 bg-[#d17f0d] text-white">
-            <a href="https://www.instagram.com/p/CRExxxAHBkf/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Read More</a>
-            
-          </button>
-        </div>
-      </div>
-
-      <!-- Review 4 -->
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img src="images/book4.jpg" class="rounded-lg shadow-lg" />
-        <div>
-          <h3 class="text-2xl font-bold mb-3">তেইল্যা চোরা</h3>
-          <p class="text-lg">
-            মুক্তিযুদ্ধ ভিত্তিক একটি উপন্যাস তেইল্যা চোরা। 
-            'কসর আলী' তার কাজের জন্য ছিলেন দিগ্বিজয়ী।  তবে কসর আলী নামে তাকে কেউ চিনতেন না।  যেমন তার শরীরের রঙ এবং গড়ন, তেমন তার পেশার সাথে জড়িয়ে তাকে ডাকা হতো 'ক্যাইল্যা চোরা ' নামে। ডাক্তারের ছেলে ডাক্তার, আইনজীবীর ছেলে আইনজীবী, চোরের ছেলে হবে চোর। কসর আলীর কথা অনুযায়ী - " চোরের পোলা চোর হইবো,  জজ ব্যারিস্টার হইবো না"! 
-            এবং হয়েছিলো তাই।  কসর আলীর ছেলে ফজর আলী। সেও বাবার পেশা অনুযায়ী চোর-ই হয়েছিলো।  বাবার ধর্ম মেনে সেও চুরি'কেই পেশা হিসেবে মেনে নিয়েছিলো। কিন্তু হঠাৎ একদিন ছেলের উপর মিথ্যা অত্যাচার সহ্য করতে না পেরে তিনি সিদ্ধান্ত নেন আর সারাজীবন চুরি করবেন না। কিন্তু বললেই হলো নাকি!  আমাদের সমাজ, সমাজের মানুষ কি অত সহজেই আমাদের ভালো পথে ফিরে আসতে দেয়!  
-            হুম হলোও তাই সহজে তাকে ভালো হতে দিলো না।  বিনা দোষে তাকে যেতে হলো জেলে। এসব শুনে হয়তো মনে হবে এটা নিতান্তই একজন চোরের জীবনের গল্প।  কিন্তু এ গল্প কিভাবে একটি মুক্তিযুদ্ধের গল্প হয়ে দাড়ায় তা এ উপন্যাসের মাধ্যমে জানা যায়।  
-            প্লটের অন্যান্য চরিত্র - ' তেইল্যা চোরার স্ত্রী আমেনা, মাঝি নসু, তার ছেলে মজিদ ' এসব মানুষগুলোও যেনো আপন কেউ হয়ে ভেসে ওঠে চোখের সামনে৷ আজন্ম পাঞ্জাবি হয়ে উঠতে যাওয়া বাচ্চুও মরার আগে পাকিস্তানিদের গালি দেয় ' শুয়োরের বাচ্চা ' বলে।  লাশের স্তূপ দেখার পর ফজর আলীর স্তম্ভিত মনোভাব ।  
-            তেইল্যা চোরা কিভাবে হয়ে উঠে একজন মুক্তিযুদ্ধা। শেষে বলে - ' ' আমার যুদ্ধ শেষ হয় নাই রে ' 
-            এটি ' ওবায়েদ হক ' এর প্রথম উপন্যাস।
-            <br>ছবি : নুসরাত জামান সুজানা।
-          </p>
-          <button class="btn btn-sm mt-4 bg-[#d17f0d] text-white">
-            <a href="https://www.instagram.com/p/CSUr2VrJDuY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Read More</a>
-            
-          </button>
-        </div>
-      </div>
-
-      <!-- Review 5 -->
-      <div class="grid md:grid-cols-2 gap-8 items-center">
-        <img src="images/book 6.jpg" class="rounded-lg shadow-lg" />
-        <div>
-          <h3 class="text-2xl font-bold mb-3">অন্ধ জাদুকর</h3>
-          <p class="text-lg">
-            গালিব সম্পর্কে আমার ধারণা সীমিত। আমি তো মাহমুদুর রহমান 'বান্দিশ' নামে ভিডিও করে সেখানেই শুধু  গালিবের নাম শুনেছি৷ গালিব সম্পর্কে বই পড়ব পড়ব করে পড়া হয়নি৷ এই বইমেলায় রহমান সাহেবকে বই গিফট দিতে গিয়ে নিজেও সাদাত হাসান মন্টো'র "মির্জা গালিব" বইটা কিনলাম। 
-            সাদাত হাসান মন্টোর নামও আমি গত বইমেলায় শুনেছিলাম। ইয়া মোটা আর বড়লোকী বই "মন্টো কী আফসানে" উল্টে পাল্টে চলে এসেছিলাম।  তো এইবার সাদাত হাসান মন্টো নামটা শুনেও পড়ার আগ্রহ জাগছে কিন্তু সময় সুযোগে পিচ্চি একটা বই শেষ করতে এত সময় লাগলো। 
-            
-            <br>বই'তে গালিবের কিছু শের  ↓ <br>
-            ১.		তুম মেরে পাস হোতে হো গো য়ক  <br>
-             	জাব কোয়ি দুসরা নেহিঁ হোতা <br>
-               ( তুমি আমার পাশে থাকো যেন <br>
-                  যখন দ্বিতীয় কেউ থাকে না) <br>
-
-            ২. 	আব তো ঘাবড়াকে য়ে ক্যাহতে হ্যায়ঁ <br>
-            	কে মন জায়েঙ্গে <br>
-               	মরকে ভব চ্যায়েন না পায়া তো কিধার 	জায়েঙ্গে <br>
-              ( এখন তো অস্থির হয়ে বলি মরেই যাব   	মরেও শান্তি না পেলে তবে কোথায় যাব)  <br>
-              
-            ৩. 	য়া রব ও না সামঝে হ্যাঁয় না সামঝেঙ্গে 	মেরি বাত <br>
-             	দে অওর দিল উনকো জো না দে 	মুঝকো যুবা অওর <br>
-              
-              ( হে খোদক, ওরা বোঝেনি বুঝবোও না  আমার কথা <br>
-               	তাদের দাও অন্য হৃদয় যদি আমায় না 	দেবে অন্য ভাষা) <br>
-                
-           
-          </p>
-          <button class="btn btn-sm mt-4 bg-[#d17f0d] text-white">
-            <a href="https://www.instagram.com/p/CqLwedAyhXO/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Read More</a>
-            
-          </button>
-        </div>
-      </div>
-
-    </div>
-
-    <!--book Photography Section -->
-    <h2 class="text-3xl font-bold montserrat-font mt-20 mb-10 text-center">
-      Book Photography
-    </h2>
-    <div class="grid md:grid-cols-2 gap-10 m-8">
-      
-      <div>
-        <img src="images/book6.jpg" class="rounded-lg shadow-xl" />
-      </div>      
-      <div>
-        <img src="images/book7.jpg" class="rounded-lg shadow-xl" />
-      </div>
-
-      <div>
-        <img src="images/book8 .png" class="rounded-lg shadow-xl" />
-      </div>
-      <div>
-        <img src="images/book9.jpg" class="rounded-lg shadow-xl" />
-      </div>
-      <div>
-        <img src="images/book10.png" class="rounded-lg shadow-xl" />
-      </div>
-      <div>
-        <img src="images/book11.png" class="rounded-lg shadow-xl" />
-      </div>
-      
-
-    </div>
-  </div>
-  </section>
-
-
-  <!-- Travel -->
-  <section id="travel" class="py-20 bg-yellow-50">
-  <div class="container mx-auto  px-5">
-    <h2 class="text-3xl font-bold text-center mb-12 montserrat-font">
-      My Traveling Moments
-    </h2>
-    
-    <div class="grid md:grid-cols-2 gap-12 items-center mb-16">      
-      <div class="w-full">
-        <div class="carousel w-full max-w-md rounded-lg shadow-xl">
-
-          <!-- Slide 1 -->
-          <div id="slide1" class="carousel-item relative w-full">
-            <img src="images/kk1.jpg" class="w-full rounded-lg" />
-            <a href="#slide8" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide2" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 2 -->
-          <div id="slide2" class="carousel-item relative w-full">
-            <img src="images/traveling/kk2.jpg" class="w-full rounded-lg" />
-            <a href="#slide1" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide3" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 3 -->
-          <div id="slide3" class="carousel-item relative w-full">
-            <img src="images/traveling/kk3.jpg" class="w-full rounded-lg" />
-            <a href="#slide2" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide4" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 4 -->
-          <div id="slide4" class="carousel-item relative w-full">
-            <img src="images/traveling/kk4.jpg" class="w-full rounded-lg" />
-            <a href="#slide3" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide5" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 5 -->
-          <div id="slide5" class="carousel-item relative w-full">
-            <img src="images/traveling/kk5.jpg" class="w-full rounded-lg" />
-            <a href="#slide4" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide6" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 6 -->
-          <div id="slide6" class="carousel-item relative w-full">
-            <img src="images/traveling/kk6.jpg" class="w-full rounded-lg" />
-            <a href="#slide5" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide7" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 7 -->
-          <div id="slide7" class="carousel-item relative w-full">
-            <img src="images/traveling/kk7.jpg" class="w-full rounded-lg" />
-            <a href="#slide6" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide8" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-          <!-- Slide 8 -->
-          <div id="slide8" class="carousel-item relative w-full">
-            <img src="images/traveling/kk8.jpg" class="w-full rounded-lg" />
-            <a href="#slide7" class="btn btn-circle absolute left-3 top-1/2 -translate-y-1/2">❮</a>
-            <a href="#slide1" class="btn btn-circle absolute right-3 top-1/2 -translate-y-1/2">❯</a>
-          </div>
-
-        </div>
-      </div>
-
-      
-      <div>
-        <h3 class="text-2xl font-bold mb-3">কাজী এন্ড কাজী টি এস্টেট </h3>
-        <p class="text-lg leading-relaxed">
-          চা ভালোবাসে না এমন মানুষ খুবই কম তাই না? <br><br>
-          তা কেমন হয় যদি এমন কোথাও যাওয়া যায় যেখানে সকাল শুরু হয় চা পাতার সুবাসে,
-          আর বিকেলের সূর্য ডোবে সবুজের ভেতর! <br><br>
-          এমনই একটি জায়গা হচ্ছে "আনন্দধারা রিসোর্ট, কাজী এন্ড কাজী টি এস্টেট"। <br>
-          পঞ্চগড়ের তেঁতুলিয়া রওশনপুর গ্রামে অবস্থিত এই চা বাগানের রিসোর্টটি
-          ভ্রমণকারীদের মনকে অন্যরকম প্রশান্তি দেয়।<br><br>
-          📌 রওশনপুর, তেঁতুলিয়া, পঞ্চগড়
-        </p>
-      </div>
-    </div>
-
-    
-    <div class="grid md:grid-cols-2 gap-10 items-center mb-16">
-      <video class="w-full max-w-md rounded-lg shadow-xl" controls>
-        <source src="images/traveling/Sajek.mp4" type="video/mp4" />
-      </video>
-      <div>
-        <h3 class="text-2xl font-bold mb-3">Exploring Sajek Valley</h3>
-        <p class="text-lg leading-relaxed">
-          Sajek Valley is a popular tourist spot in Bangladesh, situated among the hills of the Kasalong range of mountains in the northern area of the Chittagong Hill Tracts. <br>
-          places of Sajek: <br>
-          1.Sajek Vally <br>
-          2.Konglong Hill <br>
-          3.Lushi Heritage Village  
-        </p>
-      </div>
+            <footer class="foot">© <span id="yr">2026</span> Shojjoti Hossen</footer>
+        </main>
     </div>
     
-    <div class="grid md:grid-cols-2 gap-10 items-center mb-16">
-      <div>
-        <h3 class="text-2xl font-bold mb-3">তেতুলিয়া জিরো পয়েন্ট</h3>
-        <p class="text-lg leading-relaxed">
-          আচ্ছা কেমন হয় কাঠফাটা রদ্দুরে ঘুরার সময় হঠাৎ একটা বিশ্রামাগার পেলে?  
-          তেমনই একটি কাঠফাটা রদ্দুরে ছিলো আমাদের পঞ্চগড় ভ্রমণ।  
-          সূর্যের উত্তাপ যখন তীব্র থেকে তীব্রতর হচ্ছিলো আমাদের বাইক এগিয়ে যাচ্ছিলো।  
-          নদীর তীরে লুকিয়ে থাকা এক সময়কার রাজকীয় বিশ্রামালয়ে -"তেঁতুলিয়া ডাক বাংলো।" <br><br>
-          📌তেতুলিয়া জিরো পয়েন্ট, পঞ্চগড়
-        </p>
-      </div>
-      <img src="images/traveling/TZero.jpg" class="w-full max-w-md rounded-lg shadow-xl" />
-    </div>
-
-    <!-- ----------------- Travel Videos ----------------- -->
-    <h2 class="text-3xl font-bold montserrat-font mt-20 mb-10 text-center">
-      Travel Videos
-    </h2>
-    <div class="grid md:grid-cols-3 gap-10 mb-12">
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/Saree.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">Beauty of Bandarban</p>
-      </div>
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/alikhadam.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">The cloudy road of Alikhadam</p>
-      </div>
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/thanci.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">Travel Bangladesh</p>
-      </div>
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/hiddenJam.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">Hidden Trail of Bandarban</p>
-      </div>
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/jamrum.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">Jamrum Waterfall</p>
-      </div>
-      <div>
-        <video controls class="rounded-xl shadow-xl w-full">
-          <source src="images/traveling/waterfallLanglok.mp4" type="video/mp4">
-        </video>
-        <p class="mt-3 font-semibold text-center">The mighty Langlok</p>
-      </div>
-    </div>
-
-    <!-- ----------------- Travel Photography ----------------- -->
-    <h2 class="text-3xl font-bold montserrat-font mt-20 mb-10 text-center">
-      Travel Photography
-    </h2>
-    <div class="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
-      <img src="images/traveling/p1.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p2.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p3.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p4.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p5.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p6.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p7.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p8.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p9.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p10.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p11.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p12.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p13.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p14.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p15.jpg" class="w-full rounded-lg shadow-lg" />
-      <img src="images/traveling/p16.jpg" class="w-full rounded-lg shadow-lg" />
-    </div>
-
-  </div>
-  </section>
-
-
-  <!-- Footer -->
- <footer class="footer sm:footer-horizontal bg-[#142B4A] text-white p-10">
-
-  <!-- Services -->
-  <nav>
-    <h6 class="footer-title montserrat-font">Services</h6>
-    <a href="#projects" class="link link-hover">Web Development</a>
-    <a class="link link-hover">Design</a>
-    <a class="link link-hover">Digital Art</a>
-    <a class="link link-hover">Hosting</a>
-  </nav>
-
-  <!-- Navigation -->
-  <nav>
-    <h6 class="footer-title montserrat-font">More</h6>
-    <a href="#about" class="link link-hover">About Me</a>
-    <a href="#contact" class="link link-hover">Contact</a>
-    <a href="#projects" class="link link-hover">Projects</a>
-  </nav>
-
-  <!-- Social -->
-  <nav>
-    <h6 class="footer-title montserrat-font">Social</h6>
-
-    <div class="grid grid-flow-col gap-4">
-
-      <a href="https://www.facebook.com/shojjoti.hossen/" target="_blank">
-        <img src="images/Social/icons8-facebook-80.png" class="w-8 hover:scale-110 transition bg-white rounded-full">
-      </a>
-
-      <a href="https://www.youtube.com/@shojjotihossen5192" target="_blank">
-        <img src="images/Social/icons8-youtube-80.png" class="w-8 hover:scale-110 transition bg-white rounded-full">
-      </a>
-
-      <a href="https://www.linkedin.com/in/shojjoti-hossen/" target="_blank">
-        <img src="images/Social/icons8-linkedin-80.png" class="w-8 hover:scale-110 transition bg-white">
-      </a>
-
-      <a href="https://github.com/Shojjoti" target="_blank">
-        <img src="images/Social/icons8-github-80.png" class="w-8 hover:scale-110 transition bg-white rounded-full">
-      </a>
-
-    </div>
-  </nav>
-
-</footer>
-
-<!-- External JS -->
-  <script src="script.js"></script>
+    <dialog id="lb" aria-label="Image viewer"><img alt=""></dialog>
+    
+    <script src="script.js" defer></script>
 </body>
 </html>
