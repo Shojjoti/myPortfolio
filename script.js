@@ -29,7 +29,7 @@ const DATA = {
     {t:'Online Portfolio Demo', d:'A demo e-portfolio built with HTML and CSS.', tag:'HTML · CSS', img:'images/Projects/Assignment1.png', gh:'https://github.com/Shojjoti/First-assignment', live:'https://shojjoti.github.io/First-assignment/'}
   ],
 
-  certs: [['images/EnviromentClub.jpg','Environment Club'],['images/leaderShip.webp','Leadership'],['images/ParticipationSummit.webp','Leadership Summit participation'], ['images/StadiumRun.png', 'Stadium Run'], ['images/julyRun.jpeg', 'July Run']],
+  certs: [['images/EnviromentClub.jpg','Environment Club'],['images/StadiumRun.png', 'Stadium Run'], ['images/julyRun.jpeg', 'July Run'],['images/ADCNational.jpeg','ADCNational'] ,['images/CGF.jpeg', 'CGF'],['images/leaderShip.jpeg','Leadership'],['images/ParticipationSummit.jpeg','Leadership Summit participation']],
 
   illustrations: ['AmbigramShoshi','Face1','avro','body','body2','body3','body4','eye','eye2','face2','face3','face4','girl','humayuh','kodom','lip','people','people2','people3','sunset','typo'].map(n => 'images/Illustration/' + n + '.jpg'),
 
@@ -120,7 +120,8 @@ document.addEventListener('click', e => {
   else if (e.target === lb) lb.close();
 });
 
-$('#yr') && ($('#yr').textContent = new Date().getFullYear());
+//$('#yr') && ($('#yr').textContent = new Date().getFullYear());
+$('#lbx') && ($('#lbx').onclick = () => lb.close());
 
 /* ============ home page ============ */
 if (!isTravel) {
@@ -168,4 +169,15 @@ if (isTravel) {
   $('#photoTabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) draw(b.dataset.c); });
   draw('All');
   html($('#videos'), DATA.videos.map(v => `<div class="panel vid"><video src="${u(v.src)}" controls preload="metadata" playsinline></video><p>${v.t}</p></div>`).join(''));
+}
+
+/* only one video plays at a time + pause when scrolled out of view */
+document.addEventListener('play', e => {
+  if (e.target.tagName === 'VIDEO')
+    document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); });
+}, true);
+
+if ('IntersectionObserver' in window) {
+  const vo = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) en.target.pause(); }), { threshold: 0.25 });
+  document.querySelectorAll('video').forEach(v => vo.observe(v));
 }
