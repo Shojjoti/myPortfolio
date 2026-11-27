@@ -19,6 +19,8 @@ const DATA = {
     {t:'Wedding Management System', d:'Plan a wedding end to end through one agency platform.', tag:'Java', video:'images/Projects/WeddingM.mp4'},
     {t:'Fire & Smoke Detection', d:'Real-time detection with a flame sensor, buzzer and LCD display for safety alerts.', tag:'Arduino · IoT', video:'images/Projects/DLC Project.mp4'},
     {t:'Automated Car Parking', d:'Sensors and a microcontroller automate vehicle entry, exit and space detection.', tag:'Arduino · Embedded', video:'images/Projects/trafficControl .mp4'},
+    {t:'DevelopersMeet Fontend', d:'Fully responsive website', tag:'HTML · CSS', img:'images/Projects/DevelopersMeet.png', gh:'https://github.com/Shojjoti/developerMeet_assignment1' , live:'https://shojjoti.github.io/developerMeet_assignment1/'},
+    {t:'BloodBridge Website', d:'Fully responsive website among Donor and Blood Sceakers.', tag:'PHP · JavaScript · CSS', img:'images/Projects/BloodBridge.png', gh:'https://github.com/Shojjoti/BloodBridge' },
     {t:'Tea House Website', d:'Fully responsive website for a tea shop.', tag:'HTML · Tailwind CSS · DaisyUI', img:'images/Projects/treeHouse.png', gh:'https://github.com/Shojjoti/tea-shop-ad-page'},
     {t:'Penguin Fashion', d:'Winter collection e-commerce website.', tag:'HTML · CSS', img:'images/Projects/panguin.png', gh:'https://github.com/Shojjoti/Penguin-fashion-web', live:'https://shojjoti.github.io/Penguin-fashion-web/'},
     {t:'Rinterio', d:'Barn house interior website mixing rustic charm with a modern look.', tag:'HTML · CSS', img:'images/Projects/BarnHouse.png', gh:'https://github.com/Shojjoti/Barn_house_assignment03', live:'https://shojjoti.github.io/Barn_house_assignment03/'},
@@ -27,7 +29,7 @@ const DATA = {
     {t:'Online Portfolio Demo', d:'A demo e-portfolio built with HTML and CSS.', tag:'HTML · CSS', img:'images/Projects/Assignment1.png', gh:'https://github.com/Shojjoti/First-assignment', live:'https://shojjoti.github.io/First-assignment/'}
   ],
 
-  certs: [['images/EnviromentClub.jpg','Environment Club'],['images/leaderShip.jpg','Leadership'],['images/leadershipSummit.jpg','Leadership Summit']],
+  certs: [['images/EnviromentClub.jpg','Environment Club'],['images/leaderShip.webp','Leadership'],['images/ParticipationSummit.webp','Leadership Summit participation'], ['images/StadiumRun.png', 'Stadium Run'], ['images/julyRun.jpeg', 'July Run']],
 
   illustrations: ['AmbigramShoshi','Face1','avro','body','body2','body3','body4','eye','eye2','face2','face3','face4','girl','humayuh','kodom','lip','people','people2','people3','sunset','typo'].map(n => 'images/Illustration/' + n + '.jpg'),
 
